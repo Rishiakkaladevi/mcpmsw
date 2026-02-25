@@ -1,0 +1,10 @@
+langchain-groq
+langchain-mcp-adapters
+mcp
+langgraph
+python-docx
+langchain
+langchain_community
+langchain_huggingface
+docx
+nltk
